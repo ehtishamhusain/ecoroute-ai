@@ -1,0 +1,18 @@
+{
+  "active_shipments": [
+    {
+      "shipment_id": "SHIP-101",
+      "component": "Semiconductor Chips",
+      "current_port": "Port of Tokyo",
+      "destination": "Los Angeles",
+      "status": "In Transit"
+    },
+    {
+      "shipment_id": "SHIP-202",
+      "component": "Lithium Batteries",
+      "current_port": "Port of Shanghai",
+      "destination": "Rotterdam",
+      "status": "In Transit"
+    }
+  ]
+}
