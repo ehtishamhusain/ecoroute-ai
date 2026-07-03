@@ -89,14 +89,3 @@ Autonomous software pipelines deployed on enterprise corporate domains present o
 The Procurement Optimizer Agent is sandboxed from directly making active network transmission calls. Instead, it generates a data dictionary mapping {alternative_vendor, priority_level, email_payload}. The system runtime is programmatically pushed into a HALT lock, displaying interactive UI overrides (✅ Approve & Send Email / ❌ Reject Plan) on the web client interface. This ensures total management transparency and explicit human sign-off before any external communication leaves the local server runtime.
 
 ---
-
-## 🖼️ Bringing the Flowchart to Life on Your Profile
-You will notice a line inside the prompt text: ![EcoRoute AI System Architecture](./architecture.png).
-
-To make this diagram appear on your GitHub repo page:
-
-1. Draw a quick flow diagram of your system (you can use a free visual tool like Canva, Miro, or even sketch a clean chart out).
-2. Save your graphic as a standard PNG image and name it exactly: `architecture.png`.
-3. Place that `architecture.png` file directly inside your `ecoute_ai` folder right next to your `app.py` script.
-
-When you push your files to GitHub, the image will automatically link up and display as a visual flowchart right in the center of your repository landing page!
